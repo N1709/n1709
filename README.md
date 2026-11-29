@@ -5,9 +5,9 @@
                `+oooo:                   Username: N1709
               `+oooooo:                  Brain: 1.00 MiB / 1.00 MiB (100%)
               -+oooooo+:                 Uptime: 99% (patched daily with coffee)
-            `/:-:++oooo+:                Environment: Linux, git/github, vscode, Clang/LLD, dtc, mio-kitchen, godot
-           `/++++/+++++++:               OS (PC): Arch Linux (Daily use), Tinny 10 (Practical use)
-          `/++++++++++++++:              OS (Mobile): Android 17 (Daily use)
+            `/:-:++oooo+:                Environment: Linux, git/github, vscode, Clang/LLD, mio-kitchen, godot
+           `/++++/+++++++:               Operating System (PC): Arch Linux (Daily use), Tinny 10 (Practical use)
+          `/++++++++++++++:              Operaing System (Mobile): Android 17 (Daily use)
          `/+++ooooooooooooo/`            Battery (Human): 10% [running on caffeine, refusing to sleep]
         ./ooosssso++osssssso+`           Eyes (Left): ~576MP, 120° FOV, ~60Hz [Built-in]
        .oossssso-````/ossssss+`          Eyes (Right): ~576MP, 120° FOV, ~60Hz [Built-in]

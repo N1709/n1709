@@ -14,10 +14,10 @@
       -osssssso.      :ssssssso.         Hobbies: AOSP/System Development, Kernel Development, Game Dev
      :osssssss/        osssso+++.        Locale: id_ID.UTF-8
     /ossssssss/        +ssssooo/-        
-  `/ossssso+/:-        -:/+osssso+-      Notes: Whether I vanish or am reincarnated, 
- `+sso+:-`                 `.-/+oso:     I will always remember those who have shown me kindness. 
-`++:.                           `-/+/    I have absolutely no desires left for this world, 
-.`                                 `/    and I feel that I do not belong here.
+  `/ossssso+/:-        -:/+osssso+-      Notes: only emptiness
+ `+sso+:-`                 `.-/+oso:    
+`++:.                           `-/+/    
+.`                                 `/    
 ```
 
 <!-- Hey, man. For some people, the days and nights can feel heavy — whether due to specific problems or other issues. I feel that way too. I often see myself as a fool who often lacks self-confidence. Sometimes, I hide my exhaustion behind upbeat, energetic music, just to keep moving. But when it's quiet, I prefer the stillness of the night in that silence, I like listening to music. And don't forget to keep your spirits up. -->

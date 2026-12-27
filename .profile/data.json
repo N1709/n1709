@@ -1,0 +1,1122 @@
+{
+ "key": "412a90c8",
+ "stars": 23,
+ "contributions": 6508,
+ "repos": 184,
+ "followers": 123,
+ "languages": [
+  [
+   "C",
+   9690965210
+  ],
+  [
+   "Assembly",
+   100481745
+  ],
+  [
+   "Python",
+   21605477
+  ],
+  [
+   "Rust",
+   15566952
+  ],
+  [
+   "Perl",
+   9342191
+  ],
+  [
+   "C++",
+   5895853
+  ],
+  [
+   "SmPL",
+   1178373
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 16,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 10,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 14,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 176,
+    "day": 26,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 25,
+    "day": 27,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 7,
+  "longest": 35
+ },
+ "pins": [
+  {
+   "name": "ios-whyred",
+   "url": "https://github.com/N1709/ios-whyred",
+   "text": "iOS 16 userland + XNU on Redmi Note 5 Pro (Whyred)",
+   "fork": false,
+   "stars": 3,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "aetheria_vendor",
+   "url": "https://github.com/N1709/aetheria_vendor",
+   "text": "Vendor tree of AetheriaOS, based on LineageOS - test/development branch",
+   "fork": true,
+   "stars": 1,
+   "language": "CSS",
+   "topics": [
+    "aetheriaos"
+   ]
+  },
+  {
+   "name": "aetheria_packages_apps_Settings",
+   "url": "https://github.com/N1709/aetheria_packages_apps_Settings",
+   "text": "Aetheria OS Settings app, based on LineageOS.",
+   "fork": true,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "android_kernel_samsung_universal9830-unifed",
+   "url": "https://github.com/N1709/android_kernel_samsung_universal9830-unifed",
+   "text": "unified kernel for universal9830",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "UniXNU-whyred",
+   "url": "https://github.com/N1709/UniXNU-whyred",
+   "text": "About  UniXNU device repository for the Xiaomi Redmi Note 5  (whyred)",
+   "fork": false,
+   "stars": 3,
+   "language": "C++",
+   "topics": [
+    "unixnu",
+    "whyred"
+   ]
+  },
+  {
+   "name": "ios-whyred",
+   "url": "https://github.com/N1709/ios-whyred",
+   "text": "iOS 16 userland + XNU on Redmi Note 5 Pro (Whyred)",
+   "fork": false,
+   "stars": 3,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "ios-exynos990",
+   "url": "https://github.com/N1709/ios-exynos990",
+   "text": "iOS 16.7 on Exynos 990",
+   "fork": true,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "AEmulator-Plus",
+   "url": "https://github.com/N1709/AEmulator-Plus",
+   "text": "A fork of AEmulator-Sunset with new features and improvements",
+   "fork": true,
+   "stars": 2,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "android_kernel_samsung_universal9830-gki-backup",
+   "url": "https://github.com/N1709/android_kernel_samsung_universal9830-gki-backup",
+   "text": "Exynos 990 (universal9830) unified kernel on Google GKI 6.12 (android16-6.12) - base builds, Exynos support in progress",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "yigitzra1n",
+   "url": "https://github.com/N1709/yigitzra1n",
+   "text": "Open-source iOS 16.7.16 (20H392) tethered port & build toolchain for iPhone 6s (N71mAP / TSMC A9) with Wi-Fi, Audio, Camera, 1A Charging & SSH.",
+   "fork": true,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "linux",
+   "url": "https://github.com/N1709/linux",
+   "text": "Linux mainline kernel for Exynos 990 devices",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "android_kernel_samsung_universal9830-unifed",
+   "url": "https://github.com/N1709/android_kernel_samsung_universal9830-unifed",
+   "text": "unified kernel for universal9830",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "android_kernel_samsung_universal9830",
+   "url": "https://github.com/N1709/android_kernel_samsung_universal9830",
+   "text": "Linux 4.20  Upstream Kernel - universal9830",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": [
+    "android-kernel-source",
+    "experimental",
+    "exynos990",
+    "upstream",
+    "universal9830"
+   ]
+  },
+  {
+   "name": "z3sios",
+   "url": "https://github.com/N1709/z3sios",
+   "text": "iOS 16.5 on the Samsung Galaxy S20 Ultra 5G (Exynos 990): XNU, Mu-Silicium UEFI, loader, and Exynos 990 drivers",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": [
+    "arm64",
+    "exynos990",
+    "ios",
+    "kernel",
+    "samsung",
+    "uefi",
+    "xnu"
+   ]
+  },
+  {
+   "name": "ios-rosy",
+   "url": "https://github.com/N1709/ios-rosy",
+   "text": "Apple XNU-8796 kernel port and boot shim for Xiaomi Redmi 5 Plus (vince / MSM8953) targeting iOS 16 userland",
+   "fork": true,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "updater-script_exynos990",
+   "url": "https://github.com/N1709/updater-script_exynos990",
+   "text": "updater-script specifically for Samsung Exynos 990 devices.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "mysticgsi",
+   "url": "https://github.com/N1709/mysticgsi",
+   "text": "A tool to build a Generic System Image from (almost) any stock firmware",
+   "fork": true,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "OpenLiberty",
+   "url": "https://github.com/N1709/OpenLiberty",
+   "text": "Open-world game implemented in Godot Engine that can load GTA 3D-era models and textures",
+   "fork": true,
+   "stars": 1,
+   "language": "GDScript",
+   "topics": []
+  },
+  {
+   "name": "mainline_kernel_samsung_z3s",
+   "url": "https://github.com/N1709/mainline_kernel_samsung_z3s",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "z3s-mainline-linux",
+   "url": "https://github.com/N1709/z3s-mainline-linux",
+   "text": "Custom mainline Linux (Debian arm64, kernel 6.12) on the Samsung Galaxy S20 Ultra 5G (Exynos 990, z3s): display, UFS root, multi-touch, Mali-G77 GPU via Panfrost, and BCM4375 Wi-Fi.",
+   "fork": true,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "aospdtgen",
+   "url": "https://github.com/N1709/aospdtgen",
+   "text": "LineageOS device tree generator",
+   "fork": true,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "android_device_samsung_z3s",
+   "url": "https://github.com/N1709/android_device_samsung_z3s",
+   "text": "",
+   "fork": true,
+   "stars": 1,
+   "language": "Makefile",
+   "topics": []
+  },
+  {
+   "name": "GDevelop",
+   "url": "https://github.com/N1709/GDevelop",
+   "text": "🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.",
+   "fork": true,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "N1709.github.io",
+   "url": "https://github.com/N1709/N1709.github.io",
+   "text": "Just a simple website for my portfolio :)",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": [
+    "portfolio-website",
+    "html5",
+    "simple-website"
+   ]
+  },
+  {
+   "name": "duckstation",
+   "url": "https://github.com/N1709/duckstation",
+   "text": "Fast PlayStation 1 emulator for x86-64/AArch32/AArch64/RV64",
+   "fork": true,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "RoadMap-Editor",
+   "url": "https://github.com/N1709/RoadMap-Editor",
+   "text": "Drag-and-drop visual roadmap editor that runs entirely in one HTML file. Create nodes, connect them, save/load as JSON, export to SVG — zero dependencies.",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": [
+    "roadmap-editor",
+    "canvas",
+    "diagram-editor",
+    "drag-and-drop-editor",
+    "no-dependencies",
+    "roadmap",
+    "svg",
+    "visual-editor"
+   ]
+  },
+  {
+   "name": "obsidian_kernel",
+   "url": "https://github.com/N1709/obsidian_kernel",
+   "text": "Obsidian kernel source tree",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "godot",
+   "url": "https://github.com/N1709/godot",
+   "text": "Godot Engine – Multi-platform 2D and 3D game engine",
+   "fork": true,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Tide-island",
+   "url": "https://github.com/N1709/Tide-island",
+   "text": "Tide Island is a smooth, lightweight, and flexible interactive island for Hyprland.",
+   "fork": true,
+   "stars": 1,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "Sangue_e_Polvora-demo",
+   "url": "https://github.com/N1709/Sangue_e_Polvora-demo",
+   "text": "2.5d game made using godot engine - demo",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": [
+    "pseudo-3d-games",
+    "demo",
+    "indie-game-development"
+   ]
+  },
+  {
+   "name": "aetheria_packages_apps_Settings",
+   "url": "https://github.com/N1709/aetheria_packages_apps_Settings",
+   "text": "Aetheria OS Settings app, based on LineageOS.",
+   "fork": true,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "aetheria_vendor",
+   "url": "https://github.com/N1709/aetheria_vendor",
+   "text": "Vendor tree of AetheriaOS, based on LineageOS - test/development branch",
+   "fork": true,
+   "stars": 1,
+   "language": "CSS",
+   "topics": [
+    "aetheriaos"
+   ]
+  },
+  {
+   "name": "local_manifest",
+   "url": "https://github.com/N1709/local_manifest",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "productive-box",
+   "url": "https://github.com/N1709/productive-box",
+   "text": "I want to sleep",
+   "fork": true,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "sdm660-mainline",
+   "url": "https://github.com/N1709/sdm660-mainline",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "4jcraft",
+   "url": "https://github.com/N1709/4jcraft",
+   "text": "Leaked version of Minecraft Legacy Console Edition. Not for commercial purposes",
+   "fork": true,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "git-stats-automated",
+   "url": "https://github.com/N1709/git-stats-automated",
+   "text": "Minimalist GitHub activity visualizer for Gists.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "gist",
+    "github-stats",
+    "minimalist",
+    "nodejs",
+    "productivity"
+   ]
+  },
+  {
+   "name": "linux-kernel",
+   "url": "https://github.com/N1709/linux-kernel",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "n1709.github.io-old",
+   "url": "https://github.com/N1709/n1709.github.io-old",
+   "text": "Central hub for ROM updates, official news, and device-specific documentation.",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": [
+    "custom-rom",
+    "laurel-sprout",
+    "laurus",
+    "website",
+    "android",
+    "firmware-updates",
+    "n1709"
+   ]
+  },
+  {
+   "name": "Laurus_Update",
+   "url": "https://github.com/N1709/Laurus_Update",
+   "text": "Update for Laurus",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "expressive-profile",
+   "url": "https://github.com/N1709/expressive-profile",
+   "text": "Material 3 Expressive profile README generator for GitHub with daily auto-updates",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "EaglercraftDS-1.7.3",
+   "url": "https://github.com/N1709/EaglercraftDS-1.7.3",
+   "text": "EaglercraftDS-1.7.3",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "kernel_qcom-6.18",
+   "url": "https://github.com/N1709/kernel_qcom-6.18",
+   "text": "DiamaneOS kernel sources for Qualcomm devices on Linux 6.18",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "omamobile",
+   "url": "https://github.com/N1709/omamobile",
+   "text": "Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in progress)",
+   "fork": true,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Team-Win-Recovery-Project",
+   "url": "https://github.com/N1709/Team-Win-Recovery-Project",
+   "text": "Core recovery files for the Team Win Recovery Project (T.W.R.P) - this is not up to date, please see https://github.com/TeamWin/android_bootable_recovery/",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "yami",
+   "url": "https://github.com/N1709/yami",
+   "text": "A pixel-art desktop shell for Wayland, drawn in whole pixels: niri, Hyprland, sway and more.",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "android_agents",
+   "url": "https://github.com/N1709/android_agents",
+   "text": "Makes your agent behave like experienced LineageOS maintainers. Contributions are welcome.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "xnulinux",
+   "url": "https://github.com/N1709/xnulinux",
+   "text": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "dots-hyprland",
+   "url": "https://github.com/N1709/dots-hyprland",
+   "text": "Usability-first dotfiles",
+   "fork": true,
+   "stars": 0,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "orangefox_device_xiaomi_whyred-6.12",
+   "url": "https://github.com/N1709/orangefox_device_xiaomi_whyred-6.12",
+   "text": "OrangeFox  device tree for whyred with linux 6.12",
+   "fork": false,
+   "stars": 0,
+   "language": "Makefile",
+   "topics": []
+  },
+  {
+   "name": "android_device_xiaomi_whyred-6.12",
+   "url": "https://github.com/N1709/android_device_xiaomi_whyred-6.12",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Makefile",
+   "topics": []
+  },
+  {
+   "name": "kernel_common",
+   "url": "https://github.com/N1709/kernel_common",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "erofs-tools",
+   "url": "https://github.com/N1709/erofs-tools",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "android_kernel_xiaomi_sdm660-experimental",
+   "url": "https://github.com/N1709/android_kernel_xiaomi_sdm660-experimental",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "kgsl",
+   "url": "https://github.com/N1709/kgsl",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "android_device_mainline_common-2",
+   "url": "https://github.com/N1709/android_device_mainline_common-2",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "android_kernel_xiaomi_sdm660",
+   "url": "https://github.com/N1709/android_kernel_xiaomi_sdm660",
+   "text": "Linux 5.4 kernel for Xiaomi SDM660.",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "mainline_kernel_xiaomi_sdm660",
+   "url": "https://github.com/N1709/mainline_kernel_xiaomi_sdm660",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "sdm660-linux",
+   "url": "https://github.com/N1709/sdm660-linux",
+   "text": "Linux-sdm660 kernel source tree",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "Jesvi-iOS",
+   "url": "https://github.com/N1709/Jesvi-iOS",
+   "text": "iOS 16.5 on Exynos 990 Galaxy phones (S20 first): XNU, loader, userland, release tooling",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "android_kernel_samsung_universal9830-gki",
+   "url": "https://github.com/N1709/android_kernel_samsung_universal9830-gki",
+   "text": "Exynos 990 (universal9830) unified kernel on Google GKI 6.12 (android16-6.12, Linux 6.12.97) - full Google history mirrored, unified9830 branch on top",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "whyred-metal",
+   "url": "https://github.com/N1709/whyred-metal",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "hmos2universal9830",
+   "url": "https://github.com/N1709/hmos2universal9830",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "hongmeng",
+   "url": "https://github.com/N1709/hongmeng",
+   "text": "first repository",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "hakios-uefi",
+   "url": "https://github.com/N1709/hakios-uefi",
+   "text": "HakiOS UEFI",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "android_device_samsung_universal9830-common",
+   "url": "https://github.com/N1709/android_device_samsung_universal9830-common",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "edk2-msm",
+   "url": "https://github.com/N1709/edk2-msm",
+   "text": "Broken edk2 port for Qualcomm platforms xD",
+   "fork": true,
+   "stars": 0,
+   "language": "ASL",
+   "topics": []
+  },
+  {
+   "name": "brokkr-flash",
+   "url": "https://github.com/N1709/brokkr-flash",
+   "text": "Odin but better (and open-source).",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "android-upstream-linux-merge-stable-script",
+   "url": "https://github.com/N1709/android-upstream-linux-merge-stable-script",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "android_kernel_samsung_exynos990",
+   "url": "https://github.com/N1709/android_kernel_samsung_exynos990",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "lk3rd",
+   "url": "https://github.com/N1709/lk3rd",
+   "text": "lk3rd is a testing bootloader for Exynos SoCs",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "LightTouch",
+   "url": "https://github.com/N1709/LightTouch",
+   "text": "Run classic iPhone, iPod touch and iPad firmware on Android, Linux, Windows, and macOS (iPhone OS 1 to iOS 7), built on qemu-ios",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "system_prompts_leaks",
+   "url": "https://github.com/N1709/system_prompts_leaks",
+   "text": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "ipsw",
+   "url": "https://github.com/N1709/ipsw",
+   "text": "iOS/macOS Research Swiss Army Knife",
+   "fork": true,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "UniXNU",
+   "url": "https://github.com/N1709/UniXNU",
+   "text": "Run iOS and macOS on non-Apple ARM64 hardware through UEFI.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "uefi-whyred",
+   "url": "https://github.com/N1709/uefi-whyred",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Assembly",
+   "topics": []
+  },
+  {
+   "name": "SusuBubuk-Tugas",
+   "url": "https://github.com/N1709/SusuBubuk-Tugas",
+   "text": "awikwok",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "hakios-whyred",
+   "url": "https://github.com/N1709/hakios-whyred",
+   "text": "whyred",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "NativeUfs",
+   "url": "https://github.com/N1709/NativeUfs",
+   "text": "Native UFS storage driver",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "ios-sweet",
+   "url": "https://github.com/N1709/ios-sweet",
+   "text": "iOS 16 userland + XNU on Redmi Note 10 Pro (sweet, SM7150)",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "darwin-xnu",
+   "url": "https://github.com/N1709/darwin-xnu",
+   "text": "Legacy mirror of Darwin Kernel. Replaced by https://github.com/apple-oss-distributions/xnu",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "Reia",
+   "url": "https://github.com/N1709/Reia",
+   "text": "RPG game action-adventure MMO built with Godot and Rust.",
+   "fork": true,
+   "stars": 0,
+   "language": "GDScript",
+   "topics": []
+  },
+  {
+   "name": "Firmware_extractor",
+   "url": "https://github.com/N1709/Firmware_extractor",
+   "text": "Extract given archive to images",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "openwrt",
+   "url": "https://github.com/N1709/openwrt",
+   "text": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins.  We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "ColorOS-AVD",
+   "url": "https://github.com/N1709/ColorOS-AVD",
+   "text": "Run ColorOS17 on macOS",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Unciv",
+   "url": "https://github.com/N1709/Unciv",
+   "text": "Open-source Android/Desktop remake of Civ V",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "rea",
+   "url": "https://github.com/N1709/rea",
+   "text": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "godot-visual-effects",
+   "url": "https://github.com/N1709/godot-visual-effects",
+   "text": "Open-source visual effects designed in Godot, from our VFX Secrets course.",
+   "fork": true,
+   "stars": 0,
+   "language": "GDScript",
+   "topics": []
+  },
+  {
+   "name": "llvm-project",
+   "url": "https://github.com/N1709/llvm-project",
+   "text": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
+   "fork": true,
+   "stars": 0,
+   "language": "LLVM",
+   "topics": []
+  },
+  {
+   "name": "godot_heightmap_plugin",
+   "url": "https://github.com/N1709/godot_heightmap_plugin",
+   "text": "HeightMap terrain for Godot implemented in GDScript",
+   "fork": true,
+   "stars": 0,
+   "language": "GDScript",
+   "topics": []
+  },
+  {
+   "name": "godot-4-3D-Characters",
+   "url": "https://github.com/N1709/godot-4-3D-Characters",
+   "text": "Beautiful 3D animated game characters for the Godot game engine, ready to drag and drop into your projects",
+   "fork": true,
+   "stars": 0,
+   "language": "GDScript",
+   "topics": []
+  },
+  {
+   "name": "godot-3d-mannequin",
+   "url": "https://github.com/N1709/godot-3d-mannequin",
+   "text": "An Open Source 3d character and character controller for the Godot game engine",
+   "fork": true,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "aetheria_device_samsung_universal9830-common",
+   "url": "https://github.com/N1709/aetheria_device_samsung_universal9830-common",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "phpunit",
+   "url": "https://github.com/N1709/phpunit",
+   "text": "The PHP Unit Testing framework.",
+   "fork": true,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "Godot-Game-Template",
+   "url": "https://github.com/N1709/Godot-Game-Template",
+   "text": "Godot template with a main menu, options menus, pause menu, credits, scene loader, extra tools, and an example game scene.",
+   "fork": true,
+   "stars": 0,
+   "language": "GDScript",
+   "topics": []
+  },
+  {
+   "name": "android_hardware_mainline_common",
+   "url": "https://github.com/N1709/android_hardware_mainline_common",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "android_vendor_mainline",
+   "url": "https://github.com/N1709/android_vendor_mainline",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "android_kernel_mainline_configs",
+   "url": "https://github.com/N1709/android_kernel_mainline_configs",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "android_device_mainline_qcom-common",
+   "url": "https://github.com/N1709/android_device_mainline_qcom-common",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Makefile",
+   "topics": []
+  },
+  {
+   "name": "android_hardware_mainline_qcom",
+   "url": "https://github.com/N1709/android_hardware_mainline_qcom",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "android_hardware_mainline",
+   "url": "https://github.com/N1709/android_hardware_mainline",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "android_device_mainline_common",
+   "url": "https://github.com/N1709/android_device_mainline_common",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "aetheria_device_samsung_z3s",
+   "url": "https://github.com/N1709/aetheria_device_samsung_z3s",
+   "text": "Devices Tree For Samsung Galaxy S20 Ultra",
+   "fork": true,
+   "stars": 0,
+   "language": "Makefile",
+   "topics": []
+  },
+  {
+   "name": "android_device_mainline_generic",
+   "url": "https://github.com/N1709/android_device_mainline_generic",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  }
+ ]
+}

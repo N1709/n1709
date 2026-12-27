@@ -1,23 +1,15 @@
-```
-                  -`                     n1709@github
-                 .o+`                    ---------------
-                `ooo/                    Full Name: Kentaro Al danatien Ramadhan (Human)
-               `+oooo:                   Username: N1709
-              `+oooooo:                  Brain: 1.00 MiB / 1.00 MiB (100%)
-              -+oooooo+:                 Uptime: 99% (patched daily with coffee)
-            `/:-:++oooo+:                Environment: Linux, git/github, vscode, Clang/LLD, mio-kitchen, godot
-           `/++++/+++++++:               Operating System (PC): Arch Linux (Daily use), Tinny 10 (Practical use)
-          `/++++++++++++++:              Operaing System (Mobile): Android 17 (Daily use)
-         `/+++ooooooooooooo/`            Battery (Human): 10% [running on caffeine, refusing to sleep]
-        ./ooosssso++osssssso+`           Eyes (Left): ~576MP, 120° FOV, ~60Hz [Built-in]
-       .oossssso-````/ossssss+`          Eyes (Right): ~576MP, 120° FOV, ~60Hz [Built-in]
-      -osssssso.      :ssssssso.         Hobbies: AOSP/System Development, Kernel Development, Game Dev
-     :osssssss/        osssso+++.        Locale: id_ID.UTF-8
-    /ossssssss/        +ssssooo/-        
-  `/ossssso+/:-        -:/+osssso+-      Notes: only emptiness
- `+sso+:-`                 `.-/+oso:    
-`++:.                           `-/+/    
-.`                                 `/    
-```
+<div align="center">
 
-<!-- Hey, man. For some people, the days and nights can feel heavy — whether due to specific problems or other issues. I feel that way too. I often see myself as a fool who often lacks self-confidence. Sometimes, I hide my exhaustion behind upbeat, energetic music, just to keep moving. But when it's quiet, I prefer the stillness of the night in that silence, I like listening to music. And don't forget to keep your spirits up. -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Kentaro  Al Danatien Ramadhan"></picture>
+
+<a href="https://t.me/NKB0B"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="auto" alt="telegram"></picture></a>&nbsp;<a href="https://n1709.itch.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="auto" alt="itchdotio"></picture></a>&nbsp;<a href="https://discord.com/users/1277595713961721936"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="auto" alt="discord"></picture></a>&nbsp;<a href="https://xdaforums.com/m/n1709.13473169/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-4-dark.svg"><img src="assets/social-4-light.svg" width="auto" alt="xdadevelopers"></picture></a>&nbsp;<a href="https://www.paypal.com/paypalme/KentaroAlRamadhan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-5-dark.svg"><img src="assets/social-5-light.svg" width="auto" alt="buymeacoffee"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
+
+<a href="https://metawka.github.io/expressive-profile/?from=N1709"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+
+</div>

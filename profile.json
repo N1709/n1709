@@ -26,20 +26,8 @@
     "avatarShape": "cookie12",
     "chips": [
       {
-        "icon": "brand:html5",
-        "label": "HTML5"
-      },
-      {
-        "icon": "brand:css",
-        "label": "CSS"
-      },
-      {
-        "icon": "brand:php",
-        "label": "PHP"
-      },
-      {
-        "icon": "brand:c",
-        "label": "C"
+        "icon": "moon_stars",
+        "label": "Finding peace in the midnight silence"
       }
     ]
   },

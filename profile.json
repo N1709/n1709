@@ -9,20 +9,15 @@
   "order": [
     "hero",
     "socials",
-    "stats",
-    "streak",
-    "wave",
-    "buttons",
-    "about",
-    "stack",
-    "projects"
-  ],
-  "hidden": [
     "about",
     "stack",
     "projects",
-    "wave"
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
   ],
+  "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Kentaro Al Danatien Ramadhan",
@@ -53,15 +48,15 @@
     "items": [
       {
         "icon": "person",
-        "label": "Developer and designer"
+        "label": "Solo developer"
       },
       {
-        "icon": "code",
-        "label": "Mostly frontend"
+        "icon": "code_xml",
+        "label": "Working on low-level & system open-source projects"
       },
       {
-        "icon": "palette",
-        "label": "Into Material Design"
+        "icon": "brand:github",
+        "label": "Contributing to open-source communities"
       }
     ]
   },
@@ -69,44 +64,97 @@
     "title": "Tech stack",
     "groups": [
       {
-        "title": "Main",
+        "title": "LOW-LEVEL & GAMEDEV",
         "items": [
-          {
-            "icon": "brand:typescript",
-            "label": "TypeScript"
-          },
-          {
-            "icon": "brand:react",
-            "label": "React"
-          },
           {
             "icon": "brand:python",
             "label": "Python"
+          },
+          {
+            "icon": "brand:gnubash",
+            "label": "Bash"
+          },
+          {
+            "icon": "brand:c",
+            "label": "C"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          },
+          {
+            "icon": "brand:godotengine",
+            "label": "GDScript"
           }
         ]
       },
       {
-        "title": "Tools",
+        "title": "WEB",
+        "items": [
+          {
+            "icon": "brand:php",
+            "label": "PHP"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML5"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          }
+        ]
+      },
+      {
+        "title": "TOOLS",
         "items": [
           {
             "icon": "brand:git",
-            "label": "Git"
-          },
-          {
-            "icon": "brand:figma",
-            "label": "Figma"
+            "label": "GIt"
           },
           {
             "icon": "brand:githubactions",
-            "label": "GitHub Actions"
+            "label": "Git Actions"
+          },
+          {
+            "icon": "brand:godotengine",
+            "label": "Godot Engine"
+          },
+          {
+            "icon": "brand:phpmyadmin",
+            "label": "phpMyAdmin"
+          },
+          {
+            "icon": "brand:xampp",
+            "label": "XAMPP"
+          },
+          {
+            "icon": "brand:vscodium",
+            "label": "VSCodium"
+          }
+        ]
+      },
+      {
+        "title": "ENVIRONMENT",
+        "items": [
+          {
+            "icon": "brand:archlinux",
+            "label": "ArchLinux"
+          },
+          {
+            "icon": "brand:android",
+            "label": "LineageOS"
           }
         ]
       }
     ]
   },
   "projects": {
-    "source": "pinned",
-    "repos": [],
+    "source": "manual",
+    "repos": [
+      "android_kernel_samsung_universal9830-unifed",
+      "ios-whyred"
+    ],
     "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"

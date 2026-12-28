@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "login": "N1709",
+  "seed": "#5C7CFF",
+  "seedFromAvatar": false,
+  "scheme": "monochrome",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Kentaro Al Danatien Ramadhan",
+    "subtitle": "An independent developer voluntarily working for the community.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "moon_stars",
+        "label": "Finding peace in the midnight silence"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Solo developer"
+      },
+      {
+        "icon": "code_xml",
+        "label": "Working on low-level & system open-source projects"
+      },
+      {
+        "icon": "brand:github",
+        "label": "Contributing to open-source communities"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "LOW-LEVEL & GAMEDEV",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:gnubash",
+            "label": "Bash"
+          },
+          {
+            "icon": "brand:c",
+            "label": "C"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          },
+          {
+            "icon": "brand:godotengine",
+            "label": "GDScript"
+          }
+        ]
+      },
+      {
+        "title": "WEB",
+        "items": [
+          {
+            "icon": "brand:php",
+            "label": "PHP"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML5"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          }
+        ]
+      },
+      {
+        "title": "TOOLS",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "GIt"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "Git Actions"
+          },
+          {
+            "icon": "brand:godotengine",
+            "label": "Godot Engine"
+          },
+          {
+            "icon": "brand:phpmyadmin",
+            "label": "phpMyAdmin"
+          },
+          {
+            "icon": "brand:xampp",
+            "label": "XAMPP"
+          },
+          {
+            "icon": "brand:vscodium",
+            "label": "VSCodium"
+          }
+        ]
+      },
+      {
+        "title": "ENVIRONMENT",
+        "items": [
+          {
+            "icon": "brand:archlinux",
+            "label": "ArchLinux"
+          },
+          {
+            "icon": "brand:android",
+            "label": "LineageOS"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "android_kernel_samsung_universal9830-unifed",
+      "ios-whyred"
+    ],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/NKB0B"
+      },
+      {
+        "icon": "brand:linkedin",
+        "url": "https://www.linkedin.com/in/kentaroaldanatien"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/users/1277595713961721936"
+      },
+      {
+        "icon": "brand:itchdotio",
+        "url": "https://n1709.itch.io/"
+      },
+      {
+        "icon": "brand:xdadevelopers",
+        "url": "https://xdaforums.com/m/n1709.13473169/"
+      }
+    ],
+    "variant": "chip",
+    "fill": "filled",
+    "card": false
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://n1709.github.io/",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/N1709?tab=repositories",
+        "style": "tonal"
+      }
+    ]
+  }
+}

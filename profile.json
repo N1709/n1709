@@ -1,8 +1,8 @@
 {
   "version": 1,
   "login": "N1709",
-  "seed": "#4285F4",
-  "seedFromAvatar": true,
+  "seed": "#5C7CFF",
+  "seedFromAvatar": false,
   "scheme": "monochrome",
   "motion": true,
   "iconFill": true,
@@ -12,28 +12,23 @@
     "stats",
     "streak",
     "wave",
+    "buttons",
     "about",
     "stack",
-    "projects",
-    "buttons"
+    "projects"
   ],
   "hidden": [
     "about",
     "stack",
-    "projects",
-    "buttons"
+    "projects"
   ],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "Kentaro  Al Danatien Ramadhan",
-    "subtitle": "Solo Developer | Network & Embedded Systems Enthusiast | Open Source Contributor",
+    "name": "Kentaro Al Danatien Ramadhan",
+    "subtitle": "An independent developer voluntarily working for the community.",
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
-      {
-        "icon": "brand:c",
-        "label": "C"
-      },
       {
         "icon": "brand:html5",
         "label": "HTML5"
@@ -45,6 +40,10 @@
       {
         "icon": "brand:php",
         "label": "PHP"
+      },
+      {
+        "icon": "brand:c",
+        "label": "C"
       }
     ]
   },
@@ -53,7 +52,7 @@
     "items": [
       {
         "icon": "person",
-        "label": "Developer "
+        "label": "Developer and designer"
       },
       {
         "icon": "code",
@@ -105,11 +104,8 @@
     ]
   },
   "projects": {
-    "source": "manual",
-    "repos": [
-      "ios-whyred",
-      "android_kernel_samsung_universal9830-unifed"
-    ],
+    "source": "pinned",
+    "repos": [],
     "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
@@ -138,38 +134,38 @@
         "url": "https://t.me/NKB0B"
       },
       {
-        "icon": "brand:itchdotio",
-        "url": "https://n1709.itch.io/"
+        "icon": "brand:linkedin",
+        "url": "https://www.linkedin.com/in/kentaroaldanatien"
       },
       {
         "icon": "brand:discord",
         "url": "https://discord.com/users/1277595713961721936"
       },
       {
-        "icon": "brand:xdadevelopers",
-        "url": "https://xdaforums.com/m/n1709.13473169/"
+        "icon": "brand:itchdotio",
+        "url": "https://n1709.itch.io/"
       },
       {
-        "icon": "brand:buymeacoffee",
-        "url": "https://www.paypal.com/paypalme/KentaroAlRamadhan"
+        "icon": "brand:xdadevelopers",
+        "url": "https://xdaforums.com/m/n1709.13473169/"
       }
     ],
     "variant": "chip",
     "fill": "filled",
-    "card": true
+    "card": false
   },
   "buttons": {
     "items": [
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://example.com",
+        "url": "https://n1709.github.io/",
         "style": "filled"
       },
       {
         "icon": "book_2",
         "label": "All repositories",
-        "url": "",
+        "url": "https://github.com/N1709?tab=repositories",
         "style": "tonal"
       }
     ]

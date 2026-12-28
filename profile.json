@@ -20,7 +20,8 @@
   "hidden": [
     "about",
     "stack",
-    "projects"
+    "projects",
+    "wave"
   ],
   "hero": {
     "greeting": "Hi, I'm",

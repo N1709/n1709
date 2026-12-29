@@ -119,6 +119,18 @@
           {
             "icon": "brand:vscodium",
             "label": "VSCodium"
+          },
+          {
+            "icon": "brand:llvm",
+            "label": "Clang"
+          },
+          {
+            "icon": "symbol:terminal",
+            "label": "NDX"
+          },
+          {
+            "icon": "symbol:build",
+            "label": "DToolchain"
           }
         ]
       },

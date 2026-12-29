@@ -4,7 +4,7 @@
   "seed": "#5C7CFF",
   "seedFromAvatar": false,
   "scheme": "monochrome",
-  "motion": true,
+  "motion": false,
   "iconFill": true,
   "order": [
     "hero",
@@ -98,7 +98,7 @@
         "items": [
           {
             "icon": "brand:git",
-            "label": "GIt"
+            "label": "Git"
           },
           {
             "icon": "brand:githubactions",

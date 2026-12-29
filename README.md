@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Kentaro Al Danatien Ramadhan"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hey there, I&#x27;m Kentaro Al Danatien Ramadhan"></picture>
 
 <a href="https://t.me/NKB0B"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="auto" alt="telegram"></picture></a>&nbsp;<a href="https://www.linkedin.com/in/kentaroaldanatien"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="auto" alt="linkedin"></picture></a>&nbsp;<a href="https://discord.com/users/1277595713961721936"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="auto" alt="discord"></picture></a>&nbsp;<a href="https://n1709.itch.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-4-dark.svg"><img src="assets/social-4-light.svg" width="auto" alt="itchdotio"></picture></a>&nbsp;<a href="https://xdaforums.com/m/n1709.13473169/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-5-dark.svg"><img src="assets/social-5-light.svg" width="auto" alt="xdadevelopers"></picture></a>
 

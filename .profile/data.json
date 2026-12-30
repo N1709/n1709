@@ -1,9 +1,9 @@
 {
- "key": "d5b282d5",
+ "key": "49930a4a",
  "stars": 23,
  "contributions": 6448,
  "repos": 185,
- "followers": 126,
+ "followers": 127,
  "languages": [
   [
    "C",
@@ -123,9 +123,13 @@
    {
     "c": 10,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null

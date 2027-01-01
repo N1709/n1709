@@ -1,9 +1,9 @@
 {
- "key": "40fda7b6",
+ "key": "d1c3299",
  "stars": 23,
  "contributions": 6448,
- "repos": 185,
- "followers": 129,
+ "repos": 186,
+ "followers": 130,
  "languages": [
   [
    "C",
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 1,
     "today": true
    },
@@ -144,7 +144,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 35
  },
  "pins": [
@@ -560,6 +560,15 @@
    "fork": false,
    "stars": 1,
    "language": null,
+   "topics": []
+  },
+  {
+   "name": "gpucc",
+   "url": "https://github.com/N1709/gpucc",
+   "text": "An experimental fully GPU-based C compiler",
+   "fork": true,
+   "stars": 0,
+   "language": "Cuda",
    "topics": []
   },
   {
@@ -1127,15 +1136,6 @@
    "fork": true,
    "stars": 0,
    "language": "C++",
-   "topics": []
-  },
-  {
-   "name": "aetheria_device_samsung_z3s",
-   "url": "https://github.com/N1709/aetheria_device_samsung_z3s",
-   "text": "Devices Tree For Samsung Galaxy S20 Ultra",
-   "fork": true,
-   "stars": 0,
-   "language": "Makefile",
    "topics": []
   }
  ]
